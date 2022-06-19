@@ -30,7 +30,7 @@ _**WARNING: This function have a parameter typo error: "desposit" Should be"depo
 
 
 * Related Functions: [MakeWithdrawal](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#MakeWithdrawal)
-* Related Functions: [MakeWithdrawal](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#ShowUserStats)
+* Related Functions: [ShowUserStats](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#ShowUserStats)
 
 ***
 
