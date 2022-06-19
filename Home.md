@@ -12,6 +12,7 @@ We Have Some Functions, They're Simple:
 * Constructor ```User(string username, int accountnumber, double balance = 0.0)```
 * Setter ```SetUserName(string name)```
 * Setter ```SetUserBalance(double balance)```
+* Setter ```SetUSerAccountNumber(int accountnumber)```
 * Getter ```GetUserBalance()```
 * Getter ```GetUserName()```
 * Auto-property ```AccountNumber```
