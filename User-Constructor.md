@@ -26,6 +26,6 @@ namespace BankSystem
 
 _You Can't Create one object with the name less than 3 characters._
 
-_Pay attention : The AccountNumber Might be More than 0_
+_The AccountNumber Might be More than 0_
 
 * Related Functions: This Function Doesn't Have any related function
