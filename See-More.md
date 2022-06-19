@@ -1,0 +1,1 @@
+[How use constructors?](https://github.com/VictorMacielGhost/BankSystem/wiki/User-Constructor)
