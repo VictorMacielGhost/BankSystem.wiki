@@ -66,7 +66,7 @@ _This Function returns 0 if the accountnumber is less than 1_
 
 _This Function only can be used inside the mother-class_
 
-**_Warning: This Function have one error of typo, "USer"**_
+__**WARNING: This Function have one error of typo, "USer"**_
 
 * Related Functions: [AccoutNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Auto-properties/#AccountNumber)
 
