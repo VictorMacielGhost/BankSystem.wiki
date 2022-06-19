@@ -18,6 +18,7 @@ namespace BankSystem
         }
 ```
 
+* Related Functions: [SetUserName](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#SetUserName)
 
 ***
 
@@ -41,3 +42,5 @@ namespace BankSystem
             Console.WriteLine(user1.GetUserBalance());
         }
 ```
+
+* Related Functions: [SetUserBalance](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#SetUserBalance)
