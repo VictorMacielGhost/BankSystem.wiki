@@ -1,0 +1,21 @@
+# BankSystemWiki
+
+Welcome to the BankSystem Wiki, it is very simple, more for study purposes. If you want to learn more about how the system functions work, just read it.
+
+## How To compile
+
+It's very Simple, You Just Need to Use BankSystem directory, all files you should find there. And Just Run it.
+
+## Functions
+
+We Have Some Functions, They're Simple:
+* Constructor ```User(string username, int accountnumber, double balance = 0.0)```
+* Setter ```SetUserName(string name)```
+* Setter ```SetUserBalance(double balance)```
+* Getter ```GetUserBalance()```
+* Getter ```GetUserName()```
+* Auto-property ```AccountNumber```
+* Function ```MakeDeposit(double desposit)```
+* Function ```MakeWithdrawal(double withdrawal)```
+* Function ```ShowUserStats()```
+* Special Function ```ToString()```
