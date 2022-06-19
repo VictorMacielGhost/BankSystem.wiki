@@ -63,3 +63,28 @@ namespace BankSystem
 
 * Related Functions: [ShowUserStats](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#ShowUserStats)
 * Related Functions: [MakeDeposit](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#MakeDeposit)
+
+***
+
+# ShowUserStats()
+
+_This Function Don't Receive any parameter_
+
+_This Function Don't Return Any Specific Value_
+
+_This Function Will Write The Text in the Console
+
+This Function Will Show All The Stats of the user (Name, Account Number, Balance)
+
+* Related Functions: [ToString](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#ToString)
+
+***
+
+# ToString()
+
+_This Function is one override_
+
+_This Function Return the string of the class_
+
+
+* Related Functions: [ShowUserStats](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/#ToString)
