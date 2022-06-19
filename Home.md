@@ -18,8 +18,12 @@ We Have Some Functions, They're Simple:
 * Function ```MakeDeposit(double desposit)```
 * Function ```MakeWithdrawal(double withdrawal)```
 * Function ```ShowUserStats()```
-* Special Function ```ToString()```
+* Override Function ```ToString()```
 
 #### See More About These functions
 
 [Constructor: User](https://github.com/VictorMacielGhost/BankSystem/wiki/User-Constructor)
+[Setters](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/)
+[Getters](https://github.com/VictorMacielGhost/BankSystem/wiki/Getters/)
+[Auto-properties](https://github.com/VictorMacielGhost/BankSystem/wiki/Auto-properties/)
+[Class Functions](https://github.com/VictorMacielGhost/BankSystem/wiki/Class-Functions/)
