@@ -19,3 +19,7 @@ We Have Some Functions, They're Simple:
 * Function ```MakeWithdrawal(double withdrawal)```
 * Function ```ShowUserStats()```
 * Special Function ```ToString()```
+
+#### See More About These functions
+
+[Constructor: User](https://github.com/VictorMacielGhost/BankSystem/wiki/User-Constructor)
