@@ -8,6 +8,8 @@ _This Function return 0 if the name lenght if less than 3 characters_
 
 _This Function return 1 if the name has been changed_
 
+_This Function Will TRIM The "name" params_
+
 How use it
 
 ```
