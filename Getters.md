@@ -18,9 +18,13 @@ namespace BankSystem
         }
 ```
 
+
+***
+
+
 # GetUserBalance()
 
-This Function Don't Receive Any parameter_
+_This Function Don't Receive Any parameter_
 
 _This Function returns the balance of the User_
 
