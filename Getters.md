@@ -43,4 +43,4 @@ namespace BankSystem
         }
 ```
 
-* Related Functions: [SetUserBalance](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#SetUserBalance)
+* Related Functions: [SetUserBalance](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#setuserbalancedouble-balance)
