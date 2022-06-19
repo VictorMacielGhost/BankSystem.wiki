@@ -68,5 +68,5 @@ _This Function only can be used inside the mother-class_
 
 __**WARNING: This Function have one error of typo, "USer"**_
 
-* Related Functions: [AccoutNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Auto-properties/#AccountNumber)
+* Related Functions: [AccountNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Auto-properties/#AccountNumber)
 
