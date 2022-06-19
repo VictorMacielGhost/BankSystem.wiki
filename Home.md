@@ -23,6 +23,8 @@ We Have Some Functions, They're Simple:
 
 #### See More About These functions
 
+***
+
 [Constructor: User](https://github.com/VictorMacielGhost/BankSystem/wiki/User-Constructor)
 
 [Setters](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/)
