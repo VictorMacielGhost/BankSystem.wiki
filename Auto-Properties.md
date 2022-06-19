@@ -4,4 +4,4 @@
 
 _To Change the value of this Auto-property, you might use the function **[SetUSerAccountNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#SetUSerAccountNumber)**_
 
-* Related Functions: [SetUSerAccountNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#SetUSerAccountNumber)
+* Related Functions: [SetUSerAccountNumber](https://github.com/VictorMacielGhost/BankSystem/wiki/Setters/#setuseraccountnumberint-accountnumber)
